@@ -1,0 +1,6 @@
+{
+  "name": "word king",
+  "description": "An application that generates a quiz to check the user's understanding of an English word they input.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
